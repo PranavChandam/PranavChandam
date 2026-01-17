@@ -54,26 +54,5 @@ I focus on clean code, strong fundamentals, scalable solutions, and practical pr
 
 ---
 
-## 📌 Current Focus
-- Strengthening DSA fundamentals
-- Building scalable MERN applications
-- Improving backend design
-- Learning AI-based solutions
-- Writing clean and maintainable code
-
----
-
-## 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-stats.vercel.app/api?username=PranavChandam&show_icons=true&theme=react" />
-</p>
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=PranavChandam&theme=react" />
-</p>
-
----
-
 If you enjoy tech, development, or building meaningful things, feel free to connect.
 I love learning from others and sharing knowledge.
